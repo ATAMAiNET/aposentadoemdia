@@ -63,6 +63,7 @@ PAP PUB    # conteúdo pronto para o público; enviar depende de autorização d
 | Aposentado em Dia | aposentadoemdia | — |
 | Automações (Aposentado em Dia, LinkedIn, prospecção) | automacoes | — |
 | Governança | governanca | — |
+| Mutirão | mutirao | — |
 
 ## Como as instruções se organizam
 1. **Global** (preferências de cada IA): regras mínimas, iguais em tudo. É a única instrução fora do Git; os projetos ficam com o campo de instruções vazio.
